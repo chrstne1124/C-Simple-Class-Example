@@ -1,0 +1,16 @@
+#include <iostream>
+
+class Rectangle {
+public:
+    Rectangle(double w, double h) : width(w), height(h) {}
+    double area() const { return width * height; }
+
+private:
+    double width;
+    double height;
+};
+
+int main() {
+    Rectangle r(5.0, 3.0);
+    std::cout << r.area() << std::endl;
+}
